@@ -1,1 +1,3 @@
 # HKDownpatcher
+
+Mega cursed hackjob to automatically downpatch HK on 2/5/2026; obsoleted by public beta before it even got finished...
